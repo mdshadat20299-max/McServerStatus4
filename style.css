@@ -1,0 +1,33 @@
+/* style.css - shared styles across all pages */
+:root{
+  --bg1:#071022; --bg2:#0b2440;
+  --accent:#3b82f6; --accent2:#06b6d4;
+  --white:#e6eef8; --muted:#94a3b8;
+}
+body{margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(120deg,var(--bg1),var(--bg2));
+background-size:400% 400%;animation:bgMove 20s linear infinite;color:var(--white);padding-top:60px}
+@keyframes bgMove{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+header{position:fixed;top:0;left:0;right:0;height:50px;background:rgba(0,0,0,0.5);
+backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:1000}
+header h1{font-size:16px;margin:0;background:linear-gradient(90deg,var(--accent),var(--accent2));
+-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.menu-btn{cursor:pointer;font-size:22px}
+.sidebar{position:fixed;top:0;right:-260px;width:240px;height:100%;background:#0b1220;color:var(--white);
+padding:20px;transition:right .3s;z-index:1100}
+.sidebar.open{right:0}
+.sidebar h2{margin-top:0}
+.sidebar a{display:block;margin:10px 0;color:var(--accent);text-decoration:none}
+.card{background:rgba(255,255,255,0.05);border-radius:12px;padding:16px;margin:16px auto;max-width:1000px}
+footer{text-align:center;margin:20px auto;color:var(--muted);font-size:13px}
+/* Home specific */
+#serverIp{width:70%;padding:10px;border-radius:8px;border:none;margin-right:6px}
+#checkBtn{padding:10px 14px;border:none;border-radius:8px;background:linear-gradient(90deg,var(--accent),var(--accent2));
+color:#fff;font-weight:600;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+.stat{padding:12px;border-radius:10px;background:rgba(0,0,0,0.25)}
+.badge{background:rgba(59,130,246,0.2);color:var(--accent);padding:2px 6px;border-radius:999px;font-size:12px}
+.json-box{white-space:pre;overflow:auto;max-height:300px;font-size:12px;background:rgba(0,0,0,0.5);padding:10px;border-radius:8px}
+.jsonActions button{background:rgba(59,130,246,0.2);border:none;padding:6px 8px;margin-right:6px;color:var(--accent);
+border-radius:6px;cursor:pointer}
+.players-list{max-height:180px;overflow:auto;padding:8px;background:rgba(255,255,255,0.05);border-radius:8px}
+.players-list img{width:20px;height:20px;border-radius:4px;margin-right:6px;vertical-align:middle}

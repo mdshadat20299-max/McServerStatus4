@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>MC Server Status</title><link rel="stylesheet" href="style.css"/></head><body>
+<header><h1>Minecraft Server Checker</h1><div id="menuBtn" class="menu-btn">☰</div></header>
+<div id="sidebar" class="sidebar"><h2>MENU</h2>
+<a href="index.html">HOME</a><a href="about.html">ABOUT US</a><a href="faq.html">FAQ</a><a href="support.html">SUPPORT SERVER</a><a href="credits.html">CREDITS</a></div>
+<div class="card"><input id="serverIp" placeholder="play.example.com:25565"/><button id="checkBtn">Check</button></div>
+<div id="result" style="display:none">
+<div class="grid"><div class="stat"><strong>Status</strong> <span id="statusBadge" class="badge">—</span><div id="statusText"></div></div>
+<div class="stat"><strong>MOTD</strong><div id="motd"></div></div><div class="stat"><strong>Version</strong><div id="version"></div></div>
+<div class="stat"><strong>Players</strong><div id="players"></div></div><div class="stat"><strong>Plugins</strong><div id="plugins"></div></div>
+<div class="stat"><strong>Icon</strong><img id="faviconImg" style="width:60px;height:60px"/></div></div>
+<div class="card"><strong>Players</strong><div id="playersList" class="players-list">—</div></div>
+<div class="card"><strong>Raw JSON</strong><div class="jsonActions"><button id="copyJson">Copy JSON</button><button id="toggleJson">Compact</button></div><pre id="rawJson" class="json-box"></pre></div></div>
+<footer>© 2025 All rights reserved. Minecraft is a trademark of Mojang AB.</footer><script src="script.js"></script></body></html>
